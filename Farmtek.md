@@ -40,4 +40,6 @@ Note, this time is not in seconds.  this timer runs at a .125 micro second tic. 
 
  
 
-The Polaris base unit uses a temperature compensated crystal oscillator that is calibrated by Farmtek prior to shipment. i.e the timing is quite accurate.  Please don't do the math in incorrect order (example above) to avoid rounding issues and preserve the accuracy of the equipment.  
+The Polaris base unit uses a temperature compensated crystal oscillator that is calibrated by Farmtek prior to shipment. i.e the timing is quite accurate.  Please don't do the math in incorrect order (example above) to avoid rounding issues and preserve the accuracy of the equipment. ![](https://github.com/nmaludy/autoxtime/blob/main/images/timestamp_spec.pdf)
+
+
