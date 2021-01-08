@@ -44,4 +44,4 @@ The Polaris base unit uses a temperature compensated crystal oscillator that is 
 
 [timestamp_spec.pdf](https://github.com/nmaludy/autoxtime/blob/main/images/timestamp_spec.pdf)
 
-
+Sample data: [farmtek_output.log](https://github.com/nmaludy/autoxtime/blob/main/data/farmtek_output.log)
