@@ -1,1 +1,148 @@
-Welcome to the autoxtime wiki!
+# ########################
+# Requirements
+- Idiot proof!
+- Stability
+- Simplicity
+
+# Process
+- Registration
+  - create events name, number, etc
+  - Identifying person
+    - [now] name, class, and car #
+    - [future] use MotorSports Reg
+    - What about walk-ups?
+      - day of event someone shows up
+      - manually add into system
+      - can we register them into MSR and live-import from MSR?
+      - ability to manually add and are not in MSR
+  - import from MSR by default
+    - <example from WhatsApp> 
+    - included worker assignment preference
+    - SCCA number
+    - total ammount due
+  - fix / add / whatever on the fly morning of
+    - fix cars, class, numbers, etc
+    - add new drivers
+    - check people in
+    - mark paid / not paid
+      - how they paid
+        - weekend membership vs SCCA
+      - how much they paid
+    - same class with same car number
+      - MSR allows this
+      - need to allow these duplicates and flag to resolve
+        - and ongoing (don't let them add if already exists)
+  - list of members that have registered haven't checked in yet
+    - so announcer can call people out
+  - lock down / close registration
+    - get rid of folks who have not shown up / checked in
+    - clear any conflicts
+  - export event data
+    - contains Identifier and their place for season points, etc
+  - output
+    - report for Tech of cars/class/number
+
+- Run/work order
+  - worker assignment
+  - heat assignment
+    - who runs at what order over the year
+    - same groups in same heat over the year
+      - based on skills
+    - keep track of peoples skills
+      - timing
+      - safety
+    - split heats based on # registered in class
+    - manually
+      - look at timing people list
+      - look at what class they're in
+      - split them up by heat, call them <anchor classes>
+      - fill in the rest
+  - outputs
+    - run/work order classes
+    - worker checkin list/report
+    - entry list for heat to make sure cars are class+number correct
+
+- Run a car/event
+  - roles
+    - Staging
+      - enter car/class in computer, in the right order
+        - TODO: barcode
+      - limit based on heat
+      - type car number, limits/filters the available classes from that
+      - ability to auto-complete
+        - fuzzy filter
+      - quickly fix number/class
+        - maybe even add a fake number/class or flag them
+        - can come back and fix this later,
+        - maybe even take a note of car color / make / model
+      - allow car to run without number and keep track of time, fix later
+    - Car times
+      - car # = integer
+      - class = text
+      - data comes from timing to signify car started
+      - sector times
+      - timer has started on car that just left the line
+      - timers running for cars on course
+      - timer finished on car that just finished
+      - run #
+      - penalties
+        - ability to track corners from penalties
+        - cone # (each cone is numbered with a chalk number)
+        - maybe a different penalties "view"
+      - DNF
+      - re-runs (delete old time or this time)
+      - print out audit information (printer)
+        - car #, class, record #, finished time, penalties at time car crossed finished
+      - text output to a file (audit log file)
+        - capture edits, etc
+      - display finish times to the timing board
+      - printed finish time on a slip instead of person writing down
+        - car, class, time, sector times, position in class, penalties, run #
+      - ignore incoming times (pause/mute timers)
+    - announcer
+      - run time
+      - position in class
+      - improved by (delta)
+      - needed to go to next spot
+      - bigger text
+    - PAX times
+      - PAX changes every year (multiplier)
+      - calculated on display
+      - PAX for pro-solo is different than nationals, NASA, etc
+      - NASA classes
+      - changing PAX mid year, might backdate 
+    - live timing
+      - push data to a web page
+      - show PAX and Raw times (top 10 in PAX)
+      - static page that is uploaded onto the Cincy SCCA page
+    
+- Seasons
+  - All season points are kept in AxWare
+  - season long
+    - person and class on a certain day
+    - one more than half 
+    
+
+- Reports
+  - Keep track of money coming in, MSR, etc
+  - time
+    - everyones time for every run
+    - class, car, times, winners/places, offsets
+      - interval form 1st
+      - diff between cars
+    - PAX results
+    - Raw results
+  - season points
+    - Points Formula: Percentage (100-(900 * (time - time_first_place)/time_first_place))
+    - top person gets 100
+    - everyone else gets some % (above) by time diff off of first
+    - floor for minimum points
+  - audit log per run per heat
+    - raw times, sectors per run, per heat
+  
+- backup/restore
+  - backup to cloud, whatever
+  - portable across region
+  - export a "shared" event between two regions
+
+- test scenarios to displays
